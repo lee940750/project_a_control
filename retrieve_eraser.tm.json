@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "command": "retrieve",
+  "object_id": "E01",
+  "user_id": "U_A",
+  "timeout_sec": 240
+}

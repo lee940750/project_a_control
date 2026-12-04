@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+/build/
+/install/
+/log/
+/tm2_driver_ws/build/
+/tm2_driver_ws/install/
+/tm2_driver_ws/log/
+
+.env
+.env.*
+*.pem
+*.key
+*.sqlite3
+*.sqlite3-*

@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "command": "pick",
+  "object_id": "P01",
+  "source_location": "A",
+  "user_id": "U_A",
+  "timeout_sec": 60
+}

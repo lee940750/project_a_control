@@ -1,0 +1,55 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "max_frame_age_sec": 12,
+  "cameras": {
+    "storage": {
+      "camera_device": "/dev/v4l/by-id/usb-2M_UVC_CAMERA_JVCU100_20210726003-video-index0",
+      "background": "arm_vision.background.local.jpg",
+      "calibration": "../../gai_parameter/calibration_info",
+      "sources": {
+        "A": {"roi_px": [38, 255, 439, 398], "xy_mm": null}
+      },
+      "objects": {
+        "E01": {"label": "eraser", "plane_z_mm": 189, "grasp_z_mm": 168.9,
+                "approach_z_mm": 288, "roll_deg": 180, "pitch_deg": 0,
+                "yaw_offset_deg": null, "yaw_center_deg": null}
+      }
+    },
+    "return_tray": {
+      "camera_device": "/dev/v4l/by-id/usb-046d_Logitech_Webcam_C930e_9E12FABE-video-index0",
+      "background": "../tm_gai_2/gai_parameter/environment_info/bg.jpg",
+      "calibration": "../tm_gai_2/gai_parameter/calibration_info",
+      "sources": {
+        "工作檯桌面": {
+          "roi_px": [201, 182, 388, 331],
+          "workspace_corners_mm": [[465, 36, 206], [461.3, 200, 205],
+                                    [671, 208.5, 206], [677, 37, 208]]
+        }
+      },
+      "objects": {
+        "E01": {"label": "eraser", "plane_z_mm": 206, "grasp_z_mm": 207, "approach_z_mm": 250,
+                "roll_deg": 180, "pitch_deg": 0, "yaw_offset_deg": 91.3, "yaw_center_deg": -90},
+        "P01": {"label": "pen", "plane_z_mm": 206, "yaw_center_deg": -90},
+        "R01": {"label": "ruler", "plane_z_mm": 206, "min_aspect": 4, "yaw_center_deg": -90},
+        "CAL01": {"label": "calculator", "plane_z_mm": 206, "min_aspect": 1.1, "yaw_center_deg": -90}
+      }
+    }
+  },
+  "tm": {
+    "operator_verified": false,
+    "initial_objects": {"E01": "A"},
+    "home": [406, -164, 288, 180, 0, 90],
+    "sfg_host": "192.168.50.108",
+    "safeguard_source": "modbus_sf3",
+    "pick_yaw_limits_deg": null,
+    "velocity": 0.01,
+    "ptp_velocity": 0.032,
+    "acc_time_ms": 500,
+    "gripper_output": {"module": 1, "pin": 0, "closed_state": 1},
+    "grasp_input": {"module": "ee", "pin": 2, "active": 1},
+    "destinations": {
+      "A": {"drop": [332, 248, 91, 180, 0, 90], "placed_input": null},
+      "B": {"drop": [140, 235, 80, -180, 0, 90], "placed_input": null}
+    }
+  }
+}

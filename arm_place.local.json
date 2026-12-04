@@ -1,0 +1,57 @@
+{
+  "tm": {
+    "home": [
+      406,
+      -164,
+      288,
+      180,
+      0,
+      90
+    ],
+    "sfg_host": "192.168.50.108",
+    "safeguard_source": "modbus_sf3",
+    "velocity": 0.01,
+    "gripper_output": {
+      "module": 1,
+      "pin": 0,
+      "closed_state": 1
+    },
+    "grasp_input": {
+      "module": "ee",
+      "pin": 2,
+      "active": 1
+    },
+    "acc_time_ms": 500,
+    "operator_verified": false,
+    "ptp_velocity": 0.1,
+    "resume_held": {
+      "object_id": "E01",
+      "pose": [
+        316.98,
+        -446.2,
+        288.0,
+        180.0,
+        0.0,
+        153.6
+      ]
+    },
+    "destinations": {
+      "A": {
+        "drop": [332, 248, 91, 180, 0, 90],
+        "placed_input": {
+          "module": null,
+          "pin": null,
+          "active": null
+        }
+      },
+      "B": {
+        "drop": [140, 235, 80, -180, 0, 90],
+        "placed_input": {
+          "module": null,
+          "pin": null,
+          "active": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "command": "place",
+  "object_id": "E01",
+  "target_location": "B",
+  "user_id": "U_A",
+  "timeout_sec": 240
+}

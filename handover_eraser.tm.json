@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "command": "handover",
+  "object_id": "E01",
+  "source_location": "A",
+  "target_location": "B",
+  "user_id": "U_A",
+  "timeout_sec": 240
+}

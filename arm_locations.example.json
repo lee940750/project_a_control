@@ -1,0 +1,13 @@
+{
+  "sfg_host": null,
+  "home": null,
+  "velocity": null,
+  "acc_time": null,
+  "gripper_output": {"module": null, "pin": null, "closed_state": null},
+  "grasp_input": {"module": null, "pin": null, "active": null},
+  "locations": {
+    "A1": {"approach": null, "contact": null},
+    "工作檯桌面": {"approach": null, "contact": null}
+  },
+  "initial_objects": {"P01": "A1"}
+}

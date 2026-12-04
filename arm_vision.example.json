@@ -1,0 +1,102 @@
+{
+  "camera_device": 0,
+  "background": "../../gai_parameter/environment_info/bg.jpg",
+  "calibration": "../../gai_parameter/calibration_info",
+  "model": null,
+  "max_frame_age_sec": 12,
+  "sources": {
+    "A": {
+      "roi_px": null,
+      "xy_mm": null
+    },
+    "B": {
+      "roi_px": null,
+      "xy_mm": null
+    },
+    "C": {
+      "roi_px": null,
+      "xy_mm": null
+    }
+  },
+  "tm": {
+    "operator_verified": false,
+    "initial_objects": {
+      "P01": "A",
+      "E01": "A",
+      "R01": "B",
+      "CAL01": "C"
+    },
+    "home": null,
+    "sfg_host": null,
+    "pick_yaw_limits_deg": null,
+    "velocity": null,
+    "ptp_velocity": null,
+    "acc_time_ms": null,
+    "gripper_output": {
+      "module": null,
+      "pin": null,
+      "closed_state": null
+    },
+    "grasp_input": {
+      "module": null,
+      "pin": null,
+      "active": null
+    },
+    "destinations": {
+      "工作檯桌面": {
+        "drop": null,
+        "placed_input": {
+          "module": null,
+          "pin": null,
+          "active": null
+        }
+      }
+    }
+  },
+  "objects": {
+    "P01": {
+      "plane_z_mm": 189,
+      "grasp_z_mm": null,
+      "approach_z_mm": null,
+      "roll_deg": null,
+      "pitch_deg": null,
+      "yaw_offset_deg": null,
+      "yaw_center_deg": null,
+      "label": "pen",
+      "min_aspect": 3
+    },
+    "E01": {
+      "plane_z_mm": 189,
+      "grasp_z_mm": null,
+      "approach_z_mm": null,
+      "roll_deg": null,
+      "pitch_deg": null,
+      "yaw_offset_deg": null,
+      "yaw_center_deg": null,
+      "label": "eraser",
+      "min_aspect": 1.15
+    },
+    "R01": {
+      "plane_z_mm": 189,
+      "grasp_z_mm": null,
+      "approach_z_mm": null,
+      "roll_deg": null,
+      "pitch_deg": null,
+      "yaw_offset_deg": null,
+      "yaw_center_deg": null,
+      "label": "ruler",
+      "min_aspect": 4
+    },
+    "CAL01": {
+      "plane_z_mm": 189,
+      "grasp_z_mm": null,
+      "approach_z_mm": null,
+      "roll_deg": null,
+      "pitch_deg": null,
+      "yaw_offset_deg": null,
+      "yaw_center_deg": null,
+      "label": "calculator",
+      "min_aspect": 1.1
+    }
+  }
+}

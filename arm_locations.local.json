@@ -1,0 +1,47 @@
+{
+  "sfg_host": "192.168.50.108",
+  "home": [
+    476,
+    212,
+    358,
+    -180,
+    0,
+    90
+  ],
+  "velocity": 0.01,
+  "ptp_velocity": 0.032,
+  "acc_time": 500,
+  "gripper_output": {
+    "module": 1,
+    "pin": 0,
+    "closed_state": 1
+  },
+  "grasp_input": {
+    "module": "ee",
+    "pin": 2,
+    "active": 1
+  },
+  "locations": {
+    "A1": {
+      "approach": [
+        235,
+        244,
+        234,
+        180,
+        0,
+        90
+      ],
+      "contact": [
+        233,
+        240,
+        158,
+        180,
+        0,
+        90
+      ]
+    }
+  },
+  "initial_objects": {
+    "P01": "A1"
+  }
+}

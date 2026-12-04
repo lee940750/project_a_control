@@ -1,0 +1,4 @@
+[submodule "tm2_driver_ws/src/tm2_ros2"]
+	path = tm2_driver_ws/src/tm2_ros2
+	url = https://github.com/TechmanRobotInc/tm2_ros2.git
+	branch = humble
